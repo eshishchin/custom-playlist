@@ -11,7 +11,10 @@ FOOD_KEYWORDS = [
     "Nivalli",
     "Rogob",
     "Slav",
-    "Basavin"
+    "Basavin",
+    "StellaRosa",
+    "jlc",
+    "AquaUnica"
 ]
 
 # Фиксированный список лайнеров
