@@ -15,7 +15,7 @@ FOOD_KEYWORDS = [
     "StellaRosa",
     "Jlc",
     "AquaUnica",
-    "Incomlac"
+    "Incomlac",
     "Oceanfish"
 ]
 
