@@ -16,6 +16,7 @@ FOOD_KEYWORDS = [
     "Jlc",
     "AquaUnica",
     "Incomlac"
+    "Oceanfish"
 ]
 
 # Фиксированный список лайнеров
